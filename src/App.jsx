@@ -15,6 +15,7 @@ function App() {
       <div className="grid">
         {jokes.map((joke) => (
           <div className="card" key={joke.id}>
+
             <div className="tags">
               {joke.categories.map((cat, i) => (
                 <span key={i} className="tag">{cat}</span>
@@ -23,9 +24,6 @@ function App() {
 
             <p className="content">{joke.content}</p>
 
-            <div className="footer">
-              <span className="id">#{joke.id.toString().slice(-4)}</span>
-            </div>
           </div>
         ))}
       </div>
